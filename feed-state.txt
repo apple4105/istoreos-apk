@@ -1,0 +1,6 @@
+passwall-release=26.12.13-1
+cloudrun-pw=25_PassWall_26.12.13_x86_64.run|33759443
+cloudrun-singbox=25-sing-box_v1.14.11_x86_64.run|30864280
+cloudrun-xray=xray-core_v26.12.22_x86_64.run|14164833
+smartdns-release=Release48.5
+adg-i18n=luci-i18n-adguardhome-zh-cn-26.358.63130~3219117.apk
